@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1778407410 source:c:\users\muhammet sait\c projeleri\sortingalgorithms\main.c
+	<stdio.h>
+	<stdlib.h>
+	"sorting.h"
+
+1778407681 source:c:\users\muhammet sait\c projeleri\sortingalgorithms\sorting.c
+	"sorting.h"
+	<stdlib.h>
+
+1778407279 c:\users\muhammet sait\c projeleri\sortingalgorithms\sorting.h
+
